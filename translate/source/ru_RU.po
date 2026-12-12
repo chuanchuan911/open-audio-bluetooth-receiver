@@ -1,0 +1,154 @@
+# Russian (ru_RU) translation for Open Audio Bluetooth Receiver.
+# Distributed under the MIT License.
+msgid ""
+msgstr ""
+"Project-Id-Version: Open Audio Bluetooth Receiver 1.0.0\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%zu connected"
+msgstr "Подкл.: %zu"
+
+msgid ""
+"All connections will be closed.\n"
+"Exit anyway?"
+msgstr ""
+"Все подключения будут закрыты.\n"
+"Всё равно выйти?"
+
+msgid "Allow incoming connections from phone (Standby)"
+msgstr "Разрешить входящие подключения с телефона (Ожидание)"
+
+msgid "Auto (System)"
+msgstr "Авто (система)"
+
+msgid "Auto-reconnect on drop or wake"
+msgstr "Автопереподключение после обрыва или сна"
+
+msgid "Bluetooth Audio Devices"
+msgstr "Аудиоустройства Bluetooth"
+
+msgid "Bluetooth Settings"
+msgstr "Параметры Bluetooth"
+
+msgid "Bluetooth online"
+msgstr "Bluetooth в сети"
+
+msgid "Bluetooth online · Standby"
+msgstr "Bluetooth в сети · Ожидание"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Config file"
+msgstr "Файл конфигурации"
+
+msgid "Connect"
+msgstr "Подключить"
+
+msgid "Connected"
+msgstr "Подключено"
+
+msgid "Connecting"
+msgstr "Подключение"
+
+msgid "Connection failed"
+msgstr "Ошибка подключения"
+
+msgid "Device did not open audio playback"
+msgstr "Устройство не открыло воспроизведение аудио"
+
+msgid "Device unreachable or Bluetooth disconnected"
+msgstr "Устройство недоступно или Bluetooth отключён"
+
+msgid "Disconnect"
+msgstr "Отключить"
+
+msgid "Disconnect All"
+msgstr "Отключить все"
+
+msgid "Disconnected"
+msgstr "Отключено"
+
+msgid "Exit"
+msgstr "Выход"
+
+msgid "Failed to update startup setting."
+msgstr "Не удалось обновить параметр автозапуска."
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "No device connected"
+msgstr "Нет подключённых устройств"
+
+msgid "No paired Bluetooth audio devices"
+msgstr "Нет сопряжённых аудиоустройств Bluetooth"
+
+msgid "Open Audio Bluetooth Receiver"
+msgstr "Open Audio Bluetooth Receiver"
+
+msgid "Open Audio Bluetooth Receiver is not supported on this operating system version."
+msgstr "Open Audio Bluetooth Receiver не поддерживается в этой версии ОС."
+
+msgid "Open config folder"
+msgstr "Открыть папку настроек"
+
+msgid "Reconnect Last Device"
+msgstr "Подключить последнее"
+
+msgid "Reconnect on next start"
+msgstr "Переподключать при следующем запуске"
+
+msgid "Reset Audio"
+msgstr "Сбросить аудио"
+
+msgid "Reset Audio Connection"
+msgstr "Сбросить аудиоподключение"
+
+msgid "Restart"
+msgstr "Перезапуск"
+
+msgid "Retry"
+msgstr "Повторить"
+
+msgid "Select Device..."
+msgstr "Выбрать устройство…"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Settings..."
+msgstr "Настройки…"
+
+msgid "Standby"
+msgstr "Ожидание"
+
+msgid "Standby (no paired Bluetooth audio device)"
+msgstr "Ожидание (нет сопряжённых аудиоустройств)"
+
+msgid "Standby (ready for incoming connection, %zu paired)"
+msgstr "Ожидание (готов к входящему подключению, сопряжено: %zu)"
+
+msgid "Start with Windows"
+msgstr "Запускать вместе с Windows"
+
+msgid "Status"
+msgstr "Состояние"
+
+msgid "The operation was denied by the system"
+msgstr "Операция отклонена системой"
+
+msgid "The request timed out"
+msgstr "Превышено время ожидания запроса"
+
+msgid "Unknown error"
+msgstr "Неизвестная ошибка"
+
+msgid "Unsupported Operating System"
+msgstr "Неподдерживаемая ОС"

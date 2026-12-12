@@ -1,0 +1,94 @@
+name: Build & Release
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: x64
+            artifact: OpenAudioBluetoothReceiver64
+            output_dir: x64/Release
+          - platform: Win32
+            artifact: OpenAudioBluetoothReceiver32
+            output_dir: Release
+          - platform: ARM64
+            artifact: OpenAudioBluetoothReceiverARM64
+            output_dir: ARM64/Release
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Add MSBuild to PATH
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Setup NuGet
+        uses: nuget/setup-nuget@v2
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Compile 9-language translations
+        shell: pwsh
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r translate/requirements.txt
+          python translate/gen_rc.py
+
+      - name: Restore NuGet packages
+        run: nuget restore OpenAudioBluetoothReceiver.sln -NonInteractive
+
+      - name: Build (${{ matrix.platform }})
+        run: msbuild OpenAudioBluetoothReceiver.vcxproj /p:Configuration=Release /p:Platform=${{ matrix.platform }} /p:PlatformToolset=v143 /m /nologo
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact }}
+          path: |
+            ${{ matrix.output_dir }}/${{ matrix.artifact }}.exe
+            ${{ matrix.output_dir }}/${{ matrix.artifact }}.pdb
+          if-no-files-found: error
+
+  release:
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/')
+    runs-on: windows-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: release-artifacts
+
+      - name: Collect release binaries & SHA-256 checksums
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force release-assets | Out-Null
+          Get-ChildItem release-artifacts -Recurse -Filter '*.exe' | ForEach-Object {
+            Copy-Item $_.FullName (Join-Path 'release-assets' $_.Name) -Force
+          }
+          Get-ChildItem release-assets -Filter '*.exe' | Sort-Object Name | ForEach-Object {
+            $h = (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+            "$h  $($_.Name)"
+          } | Set-Content release-assets/SHA256SUMS.txt -Encoding UTF8
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: pwsh
+        run: |
+          $tag = "${{ github.ref_name }}"
+          $files = Get-ChildItem release-assets | Select-Object -ExpandProperty FullName
+          gh release create $tag @files --repo "${{ github.repository }}" --title "Open Audio Bluetooth Receiver $tag" --generate-notes

@@ -1,0 +1,154 @@
+# Simplified Chinese (zh_CN) translation for Open Audio Bluetooth Receiver.
+# Distributed under the MIT License.
+msgid ""
+msgstr ""
+"Project-Id-Version: Open Audio Bluetooth Receiver 1.0.0\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%zu connected"
+msgstr "已连接 %zu 台"
+
+msgid ""
+"All connections will be closed.\n"
+"Exit anyway?"
+msgstr ""
+"所有连接都将关闭。\n"
+"仍然要退出吗？"
+
+msgid "Allow incoming connections from phone (Standby)"
+msgstr "允许手机主动连入（待命监听）"
+
+msgid "Auto (System)"
+msgstr "自动（跟随系统）"
+
+msgid "Auto-reconnect on drop or wake"
+msgstr "意外断线或休眠唤醒后自动重连"
+
+msgid "Bluetooth Audio Devices"
+msgstr "蓝牙音频设备"
+
+msgid "Bluetooth Settings"
+msgstr "蓝牙设置"
+
+msgid "Bluetooth online"
+msgstr "蓝牙在线"
+
+msgid "Bluetooth online · Standby"
+msgstr "蓝牙在线 · 待命中"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Config file"
+msgstr "配置文件"
+
+msgid "Connect"
+msgstr "连接"
+
+msgid "Connected"
+msgstr "已连接"
+
+msgid "Connecting"
+msgstr "正在连接"
+
+msgid "Connection failed"
+msgstr "连接失败"
+
+msgid "Device did not open audio playback"
+msgstr "设备未开启蓝牙音频连接"
+
+msgid "Device unreachable or Bluetooth disconnected"
+msgstr "设备未响应或蓝牙已断开"
+
+msgid "Disconnect"
+msgstr "断开连接"
+
+msgid "Disconnect All"
+msgstr "断开全部"
+
+msgid "Disconnected"
+msgstr "未连接"
+
+msgid "Exit"
+msgstr "退出"
+
+msgid "Failed to update startup setting."
+msgstr "更新开机自启设置失败。"
+
+msgid "Language"
+msgstr "界面语言"
+
+msgid "No device connected"
+msgstr "当前未连接设备"
+
+msgid "No paired Bluetooth audio devices"
+msgstr "未找到已配对的蓝牙音频设备"
+
+msgid "Open Audio Bluetooth Receiver"
+msgstr "Open Audio Bluetooth Receiver"
+
+msgid "Open Audio Bluetooth Receiver is not supported on this operating system version."
+msgstr "此操作系统版本不支持 Open Audio Bluetooth Receiver。"
+
+msgid "Open config folder"
+msgstr "打开配置文件夹"
+
+msgid "Reconnect Last Device"
+msgstr "重连上次设备"
+
+msgid "Reconnect on next start"
+msgstr "下次启动时重新连接"
+
+msgid "Reset Audio"
+msgstr "重置音频"
+
+msgid "Reset Audio Connection"
+msgstr "重置音频连接"
+
+msgid "Restart"
+msgstr "重启"
+
+msgid "Retry"
+msgstr "重试"
+
+msgid "Select Device..."
+msgstr "选择设备…"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Settings..."
+msgstr "设置…"
+
+msgid "Standby"
+msgstr "待命中"
+
+msgid "Standby (no paired Bluetooth audio device)"
+msgstr "待命中（暂无已配对蓝牙音频设备）"
+
+msgid "Standby (ready for incoming connection, %zu paired)"
+msgstr "待命中（支持手机主动连入，已监听 %zu 台设备）"
+
+msgid "Start with Windows"
+msgstr "开机自启"
+
+msgid "Status"
+msgstr "连接状态"
+
+msgid "The operation was denied by the system"
+msgstr "操作被系统拒绝"
+
+msgid "The request timed out"
+msgstr "请求超时"
+
+msgid "Unknown error"
+msgstr "未知错误"
+
+msgid "Unsupported Operating System"
+msgstr "不支持的操作系统"

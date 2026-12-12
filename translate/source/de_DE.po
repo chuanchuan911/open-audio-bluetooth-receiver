@@ -1,0 +1,154 @@
+# German (de_DE) translation for Open Audio Bluetooth Receiver.
+# Distributed under the MIT License.
+msgid ""
+msgstr ""
+"Project-Id-Version: Open Audio Bluetooth Receiver 1.0.0\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%zu connected"
+msgstr "%zu verbunden"
+
+msgid ""
+"All connections will be closed.\n"
+"Exit anyway?"
+msgstr ""
+"Alle Verbindungen werden getrennt.\n"
+"Trotzdem beenden?"
+
+msgid "Allow incoming connections from phone (Standby)"
+msgstr "Eingehende Verbindungen vom Handy erlauben (Standby)"
+
+msgid "Auto (System)"
+msgstr "Automatisch (System)"
+
+msgid "Auto-reconnect on drop or wake"
+msgstr "Bei Abbruch oder Aufwachen automatisch neu verbinden"
+
+msgid "Bluetooth Audio Devices"
+msgstr "Bluetooth-Audiogeräte"
+
+msgid "Bluetooth Settings"
+msgstr "Bluetooth-Einstellungen"
+
+msgid "Bluetooth online"
+msgstr "Bluetooth online"
+
+msgid "Bluetooth online · Standby"
+msgstr "Bluetooth online · Standby"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Config file"
+msgstr "Konfigurationsdatei"
+
+msgid "Connect"
+msgstr "Verbinden"
+
+msgid "Connected"
+msgstr "Verbunden"
+
+msgid "Connecting"
+msgstr "Verbinden"
+
+msgid "Connection failed"
+msgstr "Verbindung fehlgeschlagen"
+
+msgid "Device did not open audio playback"
+msgstr "Gerät hat keine Audiowiedergabe geöffnet"
+
+msgid "Device unreachable or Bluetooth disconnected"
+msgstr "Gerät nicht erreichbar oder Bluetooth getrennt"
+
+msgid "Disconnect"
+msgstr "Trennen"
+
+msgid "Disconnect All"
+msgstr "Alle trennen"
+
+msgid "Disconnected"
+msgstr "Getrennt"
+
+msgid "Exit"
+msgstr "Beenden"
+
+msgid "Failed to update startup setting."
+msgstr "Autostart-Einstellung konnte nicht aktualisiert werden."
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "No device connected"
+msgstr "Kein Gerät verbunden"
+
+msgid "No paired Bluetooth audio devices"
+msgstr "Keine gekoppelten Bluetooth-Audiogeräte"
+
+msgid "Open Audio Bluetooth Receiver"
+msgstr "Open Audio Bluetooth Receiver"
+
+msgid "Open Audio Bluetooth Receiver is not supported on this operating system version."
+msgstr "Open Audio Bluetooth Receiver wird unter dieser Betriebssystemversion nicht unterstützt."
+
+msgid "Open config folder"
+msgstr "Konfigurationsordner öffnen"
+
+msgid "Reconnect Last Device"
+msgstr "Letztes Gerät neu verbinden"
+
+msgid "Reconnect on next start"
+msgstr "Beim nächsten Start neu verbinden"
+
+msgid "Reset Audio"
+msgstr "Audio zurücksetzen"
+
+msgid "Reset Audio Connection"
+msgstr "Audioverbindung zurücksetzen"
+
+msgid "Restart"
+msgstr "Neu starten"
+
+msgid "Retry"
+msgstr "Wiederholen"
+
+msgid "Select Device..."
+msgstr "Gerät auswählen…"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Settings..."
+msgstr "Einstellungen…"
+
+msgid "Standby"
+msgstr "Standby"
+
+msgid "Standby (no paired Bluetooth audio device)"
+msgstr "Standby (kein gekoppeltes Bluetooth-Audiogerät)"
+
+msgid "Standby (ready for incoming connection, %zu paired)"
+msgstr "Standby (bereit für eingehende Verbindung, %zu gekoppelt)"
+
+msgid "Start with Windows"
+msgstr "Mit Windows starten"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "The operation was denied by the system"
+msgstr "Der Vorgang wurde vom System verweigert"
+
+msgid "The request timed out"
+msgstr "Zeitüberschreitung der Anforderung"
+
+msgid "Unknown error"
+msgstr "Unbekannter Fehler"
+
+msgid "Unsupported Operating System"
+msgstr "Nicht unterstütztes Betriebssystem"

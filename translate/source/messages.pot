@@ -1,0 +1,153 @@
+# Open Audio Bluetooth Receiver translation template.
+# Distributed under the MIT License.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Open Audio Bluetooth Receiver 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%zu connected"
+msgstr ""
+
+msgid ""
+"All connections will be closed.\n"
+"Exit anyway?"
+msgstr ""
+
+msgid "Allow incoming connections from phone (Standby)"
+msgstr ""
+
+msgid "Auto (System)"
+msgstr ""
+
+msgid "Auto-reconnect on drop or wake"
+msgstr ""
+
+msgid "Bluetooth Audio Devices"
+msgstr ""
+
+msgid "Bluetooth Settings"
+msgstr ""
+
+msgid "Bluetooth online"
+msgstr ""
+
+msgid "Bluetooth online · Standby"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Config file"
+msgstr ""
+
+msgid "Connect"
+msgstr ""
+
+msgid "Connected"
+msgstr ""
+
+msgid "Connecting"
+msgstr ""
+
+msgid "Connection failed"
+msgstr ""
+
+msgid "Device did not open audio playback"
+msgstr ""
+
+msgid "Device unreachable or Bluetooth disconnected"
+msgstr ""
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect All"
+msgstr ""
+
+msgid "Disconnected"
+msgstr ""
+
+msgid "Exit"
+msgstr ""
+
+msgid "Failed to update startup setting."
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "No device connected"
+msgstr ""
+
+msgid "No paired Bluetooth audio devices"
+msgstr ""
+
+msgid "Open Audio Bluetooth Receiver"
+msgstr ""
+
+msgid "Open Audio Bluetooth Receiver is not supported on this operating system version."
+msgstr ""
+
+msgid "Open config folder"
+msgstr ""
+
+msgid "Reconnect Last Device"
+msgstr ""
+
+msgid "Reconnect on next start"
+msgstr ""
+
+msgid "Reset Audio"
+msgstr ""
+
+msgid "Reset Audio Connection"
+msgstr ""
+
+msgid "Restart"
+msgstr ""
+
+msgid "Retry"
+msgstr ""
+
+msgid "Select Device..."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Settings..."
+msgstr ""
+
+msgid "Standby"
+msgstr ""
+
+msgid "Standby (no paired Bluetooth audio device)"
+msgstr ""
+
+msgid "Standby (ready for incoming connection, %zu paired)"
+msgstr ""
+
+msgid "Start with Windows"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "The operation was denied by the system"
+msgstr ""
+
+msgid "The request timed out"
+msgstr ""
+
+msgid "Unknown error"
+msgstr ""
+
+msgid "Unsupported Operating System"
+msgstr ""

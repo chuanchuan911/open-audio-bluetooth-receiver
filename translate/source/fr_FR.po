@@ -1,0 +1,154 @@
+# French (fr_FR) translation for Open Audio Bluetooth Receiver.
+# Distributed under the MIT License.
+msgid ""
+msgstr ""
+"Project-Id-Version: Open Audio Bluetooth Receiver 1.0.0\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%zu connected"
+msgstr "%zu connecté(s)"
+
+msgid ""
+"All connections will be closed.\n"
+"Exit anyway?"
+msgstr ""
+"Toutes les connexions seront fermées.\n"
+"Quitter quand même ?"
+
+msgid "Allow incoming connections from phone (Standby)"
+msgstr "Autoriser les connexions entrantes du téléphone (Veille)"
+
+msgid "Auto (System)"
+msgstr "Auto (Système)"
+
+msgid "Auto-reconnect on drop or wake"
+msgstr "Reconnexion auto après coupure ou mise en veille"
+
+msgid "Bluetooth Audio Devices"
+msgstr "Appareils audio Bluetooth"
+
+msgid "Bluetooth Settings"
+msgstr "Paramètres Bluetooth"
+
+msgid "Bluetooth online"
+msgstr "Bluetooth en ligne"
+
+msgid "Bluetooth online · Standby"
+msgstr "Bluetooth en ligne · Veille"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Config file"
+msgstr "Fichier de configuration"
+
+msgid "Connect"
+msgstr "Connecter"
+
+msgid "Connected"
+msgstr "Connecté"
+
+msgid "Connecting"
+msgstr "Connexion"
+
+msgid "Connection failed"
+msgstr "Échec de la connexion"
+
+msgid "Device did not open audio playback"
+msgstr "L'appareil n'a pas ouvert la lecture audio"
+
+msgid "Device unreachable or Bluetooth disconnected"
+msgstr "Appareil inaccessible ou Bluetooth déconnecté"
+
+msgid "Disconnect"
+msgstr "Déconnecter"
+
+msgid "Disconnect All"
+msgstr "Tout déconnecter"
+
+msgid "Disconnected"
+msgstr "Déconnecté"
+
+msgid "Exit"
+msgstr "Quitter"
+
+msgid "Failed to update startup setting."
+msgstr "Impossible de mettre à jour le démarrage automatique."
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "No device connected"
+msgstr "Aucun appareil connecté"
+
+msgid "No paired Bluetooth audio devices"
+msgstr "Aucun appareil audio Bluetooth couplé"
+
+msgid "Open Audio Bluetooth Receiver"
+msgstr "Open Audio Bluetooth Receiver"
+
+msgid "Open Audio Bluetooth Receiver is not supported on this operating system version."
+msgstr "Open Audio Bluetooth Receiver n'est pas pris en charge par cette version du système."
+
+msgid "Open config folder"
+msgstr "Ouvrir le dossier de config"
+
+msgid "Reconnect Last Device"
+msgstr "Reconnecter le dernier appareil"
+
+msgid "Reconnect on next start"
+msgstr "Reconnecter au prochain démarrage"
+
+msgid "Reset Audio"
+msgstr "Réinit. audio"
+
+msgid "Reset Audio Connection"
+msgstr "Réinitialiser la connexion audio"
+
+msgid "Restart"
+msgstr "Redémarrer"
+
+msgid "Retry"
+msgstr "Réessayer"
+
+msgid "Select Device..."
+msgstr "Choisir un appareil…"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Settings..."
+msgstr "Paramètres…"
+
+msgid "Standby"
+msgstr "Veille"
+
+msgid "Standby (no paired Bluetooth audio device)"
+msgstr "Veille (aucun appareil audio Bluetooth couplé)"
+
+msgid "Standby (ready for incoming connection, %zu paired)"
+msgstr "Veille (prêt pour connexion entrante, %zu couplé(s))"
+
+msgid "Start with Windows"
+msgstr "Démarrer avec Windows"
+
+msgid "Status"
+msgstr "État"
+
+msgid "The operation was denied by the system"
+msgstr "Opération refusée par le système"
+
+msgid "The request timed out"
+msgstr "Délai de la demande dépassé"
+
+msgid "Unknown error"
+msgstr "Erreur inconnue"
+
+msgid "Unsupported Operating System"
+msgstr "Système d'exploitation non pris en charge"

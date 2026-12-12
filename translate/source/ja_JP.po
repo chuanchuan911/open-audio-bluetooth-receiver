@@ -1,0 +1,154 @@
+# Japanese (ja_JP) translation for Open Audio Bluetooth Receiver.
+# Distributed under the MIT License.
+msgid ""
+msgstr ""
+"Project-Id-Version: Open Audio Bluetooth Receiver 1.0.0\n"
+"Language: ja_JP\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%zu connected"
+msgstr "%zu 台接続中"
+
+msgid ""
+"All connections will be closed.\n"
+"Exit anyway?"
+msgstr ""
+"すべての接続が切断されます。\n"
+"終了してもよろしいですか？"
+
+msgid "Allow incoming connections from phone (Standby)"
+msgstr "スマホからの着信接続を許可（待機モード）"
+
+msgid "Auto (System)"
+msgstr "自動（システム設定）"
+
+msgid "Auto-reconnect on drop or wake"
+msgstr "切断時・スリープ復帰時に自動再接続"
+
+msgid "Bluetooth Audio Devices"
+msgstr "Bluetooth オーディオデバイス"
+
+msgid "Bluetooth Settings"
+msgstr "Bluetooth 設定"
+
+msgid "Bluetooth online"
+msgstr "Bluetooth オンライン"
+
+msgid "Bluetooth online · Standby"
+msgstr "Bluetooth オンライン・待機中"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Config file"
+msgstr "設定ファイル"
+
+msgid "Connect"
+msgstr "接続"
+
+msgid "Connected"
+msgstr "接続済み"
+
+msgid "Connecting"
+msgstr "接続中"
+
+msgid "Connection failed"
+msgstr "接続に失敗しました"
+
+msgid "Device did not open audio playback"
+msgstr "デバイスがオーディオ再生を開始しませんでした"
+
+msgid "Device unreachable or Bluetooth disconnected"
+msgstr "デバイスに到達できないか Bluetooth が切断されました"
+
+msgid "Disconnect"
+msgstr "切断"
+
+msgid "Disconnect All"
+msgstr "すべて切断"
+
+msgid "Disconnected"
+msgstr "未接続"
+
+msgid "Exit"
+msgstr "終了"
+
+msgid "Failed to update startup setting."
+msgstr "スタートアップ設定の更新に失敗しました。"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "No device connected"
+msgstr "接続中のデバイスはありません"
+
+msgid "No paired Bluetooth audio devices"
+msgstr "ペアリング済みの Bluetooth オーディオデバイスがありません"
+
+msgid "Open Audio Bluetooth Receiver"
+msgstr "Open Audio Bluetooth Receiver"
+
+msgid "Open Audio Bluetooth Receiver is not supported on this operating system version."
+msgstr "この OS バージョンでは Open Audio Bluetooth Receiver はサポートされていません。"
+
+msgid "Open config folder"
+msgstr "設定フォルダーを開く"
+
+msgid "Reconnect Last Device"
+msgstr "前回のデバイスに再接続"
+
+msgid "Reconnect on next start"
+msgstr "次回起動時に自動再接続"
+
+msgid "Reset Audio"
+msgstr "オーディオをリセット"
+
+msgid "Reset Audio Connection"
+msgstr "オーディオ接続をリセット"
+
+msgid "Restart"
+msgstr "再起動"
+
+msgid "Retry"
+msgstr "再試行"
+
+msgid "Select Device..."
+msgstr "デバイスを選択…"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Settings..."
+msgstr "設定…"
+
+msgid "Standby"
+msgstr "待機中"
+
+msgid "Standby (no paired Bluetooth audio device)"
+msgstr "待機中（ペアリング済みオーディオデバイスなし）"
+
+msgid "Standby (ready for incoming connection, %zu paired)"
+msgstr "待機中（着信接続を待機中・%zu 台ペアリング済み）"
+
+msgid "Start with Windows"
+msgstr "Windows 起動時に自動実行"
+
+msgid "Status"
+msgstr "接続状態"
+
+msgid "The operation was denied by the system"
+msgstr "操作がシステムによって拒否されました"
+
+msgid "The request timed out"
+msgstr "リクエストがタイムアウトしました"
+
+msgid "Unknown error"
+msgstr "不明なエラー"
+
+msgid "Unsupported Operating System"
+msgstr "未対応のオペレーティングシステム"
